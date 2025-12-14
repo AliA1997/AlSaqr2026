@@ -1,0 +1,9 @@
+[submodule "Meetup"]
+	path = Meetup
+	url = https://github.com/AliA1997/alsaqr-meetup.git
+[submodule "SocialMedia"]
+	path = SocialMedia
+	url = https://github.com/AliA1997/alsaqr-frontend-v2.git
+[submodule "Zook"]
+	path = Zook
+	url = https://github.com/AliA1997/alsaqr-zook.git
